@@ -71,7 +71,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=t=>{t=Math.max(0,t|0);const h=t/3600|0,m=(t%3600)/60|0;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(t%60).padStart(2,'0')};
 const ls={get:(k,d)=>{try{const v=localStorage.getItem('ec_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem('ec_'+k,JSON.stringify(v))}catch(e){}}};
 const KIND={ecouter:'Écouter',dire:"Dire d'abord",vocab:'Vocabulaire',story:'Histoire',tcf:'TCF'};
-let INST=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();INST=e;if(!location.hash)home()});window.addEventListener('appinstalled',()=>{INST=null;if(!location.hash)home()});
+let INST=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();INST=e;if(C&&!location.hash)home()});window.addEventListener('appinstalled',()=>{INST=null;if(C&&!location.hash)home()});
 let C=null,TR={},cur=null,raf=0,segI=-1,rate=ls.get('rate',1),hide=ls.get('hide',false),showEn=ls.get('en',true),loopN=null,autoNext=ls.get('auto',true),sleepAt=0,sleepEnd=false;
 const url=t=>'audio/'+t.id+'.mp3?v='+t.size;
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
