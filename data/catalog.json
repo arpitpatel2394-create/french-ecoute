@@ -1,0 +1,1257 @@
+{
+"sets": [
+{
+"id": 1,
+"units": [
+1,
+2,
+3,
+4
+],
+"titles": {
+"1": "Bonjour ! Je suis Arpit.",
+"2": "J'ai trente et un ans. Je parle anglais.",
+"3": "Vous parlez anglais ?",
+"4": "Ma famille, mes amis"
+}
+}
+],
+"tracks": [
+{
+"id": "s1u1-ecouter",
+"set": 1,
+"u": 1,
+"kind": "ecouter",
+"n": 134,
+"dur": 920.0,
+"size": 4600651
+},
+{
+"id": "s1u1-dire1",
+"set": 1,
+"u": 1,
+"kind": "dire",
+"part": 1,
+"parts": 2,
+"n": 67,
+"dur": 787.7,
+"size": 3938970
+},
+{
+"id": "s1u1-dire2",
+"set": 1,
+"u": 1,
+"kind": "dire",
+"part": 2,
+"parts": 2,
+"n": 67,
+"dur": 887.8,
+"size": 4439606
+},
+{
+"id": "s1u1-vocab",
+"set": 1,
+"u": 1,
+"kind": "vocab",
+"n": 91,
+"dur": 541.6,
+"size": 2708341
+},
+{
+"id": "s1u1-lecture1",
+"set": 1,
+"u": 1,
+"kind": "story",
+"title": "Une classe à Montréal",
+"src": "reading",
+"dur": 34.0,
+"size": 170545
+},
+{
+"id": "s1u1-lecture2",
+"set": 1,
+"u": 1,
+"kind": "story",
+"title": "Un message de Rohan",
+"src": "reading",
+"dur": 26.1,
+"size": 131100
+},
+{
+"id": "s1u2-ecouter",
+"set": 1,
+"u": 2,
+"kind": "ecouter",
+"n": 175,
+"dur": 1174.1,
+"size": 5870855
+},
+{
+"id": "s1u2-dire1",
+"set": 1,
+"u": 2,
+"kind": "dire",
+"part": 1,
+"parts": 2,
+"n": 88,
+"dur": 1075.0,
+"size": 5375574
+},
+{
+"id": "s1u2-dire2",
+"set": 1,
+"u": 2,
+"kind": "dire",
+"part": 2,
+"parts": 2,
+"n": 87,
+"dur": 1051.3,
+"size": 5256978
+},
+{
+"id": "s1u2-vocab",
+"set": 1,
+"u": 2,
+"kind": "vocab",
+"n": 99,
+"dur": 538.0,
+"size": 2690447
+},
+{
+"id": "s1u2-lecture1",
+"set": 1,
+"u": 2,
+"kind": "story",
+"title": "Le profil de Léa",
+"src": "reading",
+"dur": 33.0,
+"size": 165713
+},
+{
+"id": "s1u2-lecture2",
+"set": 1,
+"u": 2,
+"kind": "story",
+"title": "Un courriel à l'école",
+"src": "reading",
+"dur": 31.2,
+"size": 156700
+},
+{
+"id": "s1u3-ecouter",
+"set": 1,
+"u": 3,
+"kind": "ecouter",
+"n": 213,
+"dur": 1376.6,
+"size": 6883492
+},
+{
+"id": "s1u3-dire1",
+"set": 1,
+"u": 3,
+"kind": "dire",
+"part": 1,
+"parts": 2,
+"n": 107,
+"dur": 1240.7,
+"size": 6204178
+},
+{
+"id": "s1u3-dire2",
+"set": 1,
+"u": 3,
+"kind": "dire",
+"part": 2,
+"parts": 2,
+"n": 106,
+"dur": 1266.7,
+"size": 6334268
+},
+{
+"id": "s1u3-vocab",
+"set": 1,
+"u": 3,
+"kind": "vocab",
+"n": 87,
+"dur": 517.3,
+"size": 2587133
+},
+{
+"id": "s1u3-lecture1",
+"set": 1,
+"u": 3,
+"kind": "story",
+"title": "L'horaire de l'école",
+"src": "reading",
+"dur": 28.6,
+"size": 143247
+},
+{
+"id": "s1u3-lecture2",
+"set": 1,
+"u": 3,
+"kind": "story",
+"title": "Arpit téléphone à l'école",
+"src": "reading",
+"dur": 27.8,
+"size": 139329
+},
+{
+"id": "s1u4-ecouter",
+"set": 1,
+"u": 4,
+"kind": "ecouter",
+"n": 183,
+"dur": 1172.9,
+"size": 5864978
+},
+{
+"id": "s1u4-dire1",
+"set": 1,
+"u": 4,
+"kind": "dire",
+"part": 1,
+"parts": 2,
+"n": 92,
+"dur": 1080.1,
+"size": 5401043
+},
+{
+"id": "s1u4-dire2",
+"set": 1,
+"u": 4,
+"kind": "dire",
+"part": 2,
+"parts": 2,
+"n": 91,
+"dur": 1040.6,
+"size": 5203296
+},
+{
+"id": "s1u4-vocab",
+"set": 1,
+"u": 4,
+"kind": "vocab",
+"n": 65,
+"dur": 393.5,
+"size": 1967770
+},
+{
+"id": "s1u4-lecture1",
+"set": 1,
+"u": 4,
+"kind": "story",
+"title": "La famille d'Arpit",
+"src": "reading",
+"dur": 39.5,
+"size": 198235
+},
+{
+"id": "s1u4-lecture2",
+"set": 1,
+"u": 4,
+"kind": "story",
+"title": "Ma voisine Claire",
+"src": "reading",
+"dur": 35.2,
+"size": 176553
+},
+{
+"id": "s1-histoire1",
+"set": 1,
+"u": 1,
+"kind": "story",
+"title": "Au bureau",
+"qs": [
+{
+"q": "Arpit est...",
+"qen": "Arpit is...",
+"opts": [
+"consultant",
+"comptable",
+"médecin",
+"vendeur"
+],
+"a": 1,
+"why": "« Non, je suis comptable. » Claire is the consultant - the trap is answer A."
+},
+{
+"q": "Arpit est de quel pays ?",
+"qen": "Which country is Arpit from?",
+"opts": [
+"Canada",
+"France",
+"Inde",
+"Maroc"
+],
+"a": 2,
+"why": "« Je suis indien » = I'm Indian."
+},
+{
+"q": "Léa est...",
+"qen": "Léa is...",
+"opts": [
+"comptable et indienne",
+"médecin et canadienne",
+"consultante et française",
+"médecin et indienne"
+],
+"a": 1,
+"why": "« Elle est médecin. Elle est canadienne. » Two facts in one answer - check both."
+},
+{
+"q": "Claire dit...",
+"qen": "Claire says...",
+"opts": [
+"Bonne nuit !",
+"Au revoir, monsieur !",
+"Bonne journée !",
+"Bonsoir !"
+],
+"a": 2,
+"why": "« Bonne journée ! » = Have a good day."
+}
+],
+"dur": 23.7,
+"size": 118953
+},
+{
+"id": "s1-histoire2",
+"set": 1,
+"u": 1,
+"kind": "story",
+"title": "Le soir, à la maison",
+"qs": [
+{
+"q": "Meena est...",
+"qen": "Meena is...",
+"opts": [
+"médecin",
+"ingénieure",
+"professeure",
+"vendeuse"
+],
+"a": 1,
+"why": "« Elle est ingénieure. »"
+},
+{
+"q": "Ce soir, Meena est...",
+"qen": "Tonight, Meena is...",
+"opts": [
+"au bureau",
+"à Paris",
+"à la maison",
+"à l'école"
+],
+"a": 2,
+"why": "« Ce soir, Meena est à la maison. » Paris is tomorrow."
+},
+{
+"q": "Comment est Meena ?",
+"qen": "How is Meena?",
+"opts": [
+"fatiguée et contente",
+"fatiguée et malade",
+"contente, pas fatiguée",
+"très fatiguée, pas contente"
+],
+"a": 0,
+"why": "« Elle est fatiguée, mais elle est contente. »"
+},
+{
+"q": "Demain, ils sont...",
+"qen": "Tomorrow, they are...",
+"opts": [
+"à Ahmedabad",
+"à Montréal",
+"à Toronto",
+"à Paris"
+],
+"a": 3,
+"why": "« Aujourd'hui... à Ahmedabad. Demain... à Paris. » Two places, two days."
+}
+],
+"dur": 21.4,
+"size": 107590
+},
+{
+"id": "s1-histoire3",
+"set": 1,
+"u": 1,
+"kind": "story",
+"title": "Une nouvelle étudiante",
+"qs": [
+{
+"q": "Giulia est...",
+"qen": "Giulia is...",
+"opts": [
+"professeure",
+"étudiante",
+"médecin",
+"avocate"
+],
+"a": 1,
+"why": "« Oui, je suis étudiante. »"
+},
+{
+"q": "Giulia est...",
+"qen": "Giulia is...",
+"opts": [
+"française",
+"canadienne",
+"italienne",
+"espagnole"
+],
+"a": 2,
+"why": "« Non, je suis italienne. » Marc guessed française - the trap."
+},
+{
+"q": "Marc est...",
+"qen": "Marc is...",
+"opts": [
+"étudiant",
+"vendeur",
+"le professeur",
+"comptable"
+],
+"a": 2,
+"why": "« Je suis le professeur. »"
+},
+{
+"q": "Où est le bureau ?",
+"qen": "Where is the office?",
+"opts": [
+"ici",
+"là",
+"à Rome",
+"à la maison"
+],
+"a": 1,
+"why": "« L'école est ici, et le bureau est là. »"
+}
+],
+"dur": 23.5,
+"size": 118039
+},
+{
+"id": "s1-histoire4",
+"set": 1,
+"u": 2,
+"kind": "story",
+"title": "Léa à Montréal",
+"qs": [
+{
+"q": "Léa a quel âge ?",
+"qen": "How old is Léa?",
+"opts": [
+"18 ans",
+"28 ans",
+"38 ans",
+"24 ans"
+],
+"a": 1,
+"why": "« vingt-huit ans » = 28."
+},
+{
+"q": "Léa ne parle pas...",
+"qen": "Léa doesn't speak...",
+"opts": [
+"français",
+"anglais",
+"hindi",
+"espagnol"
+],
+"a": 2,
+"why": "« Je ne parle pas hindi. » Listen for ne ... pas."
+},
+{
+"q": "Qu'est-ce que Léa aime ?",
+"qen": "What does Léa like?",
+"opts": [
+"le thé",
+"le café",
+"le pain",
+"l'eau"
+],
+"a": 1,
+"why": "« J'aime le café, mais je n'aime pas le thé. »"
+},
+{
+"q": "Léa a envie de...",
+"qen": "Léa wants to...",
+"opts": [
+"habiter en Inde",
+"visiter l'Inde",
+"travailler à Toronto",
+"acheter un chat"
+],
+"a": 1,
+"why": "« J'ai envie de visiter l'Inde. »"
+}
+],
+"dur": 24.2,
+"size": 121304
+},
+{
+"id": "s1-histoire5",
+"set": 1,
+"u": 2,
+"kind": "story",
+"title": "Au café",
+"qs": [
+{
+"q": "La femme...",
+"qen": "The woman...",
+"opts": [
+"a faim",
+"a soif",
+"a froid",
+"a peur"
+],
+"a": 1,
+"why": "« je n'ai pas faim, mais j'ai soif »."
+},
+{
+"q": "Elle prend...",
+"qen": "She has...",
+"opts": [
+"un café",
+"un thé",
+"l'eau",
+"le pain"
+],
+"a": 1,
+"why": "« Un thé, s'il vous plaît. »"
+},
+{
+"q": "L'homme a...",
+"qen": "The man is...",
+"opts": [
+"faim",
+"soif",
+"chaud",
+"raison"
+],
+"a": 0,
+"why": "« Moi, j'ai faim ! »"
+},
+{
+"q": "L'homme demande...",
+"qen": "The man asks for...",
+"opts": [
+"le café et le thé",
+"le pain et l'eau",
+"le thé et le pain",
+"l'eau et le café"
+],
+"a": 1,
+"why": "« Le pain, s'il vous plaît, et l'eau. »"
+}
+],
+"dur": 22.7,
+"size": 113990
+},
+{
+"id": "s1-histoire6",
+"set": 1,
+"u": 2,
+"kind": "story",
+"title": "La famille Patel",
+"qs": [
+{
+"q": "Rajesh a...",
+"qen": "Rajesh is...",
+"opts": [
+"55 ans",
+"60 ans",
+"65 ans",
+"50 ans"
+],
+"a": 1,
+"why": "Rajesh = soixante (60). Asha = cinquante-cinq (55) - the trap."
+},
+{
+"q": "Où habite Priya ?",
+"qen": "Where does Priya live?",
+"opts": [
+"à Ahmedabad",
+"à Mumbai",
+"à Pune",
+"à Paris"
+],
+"a": 2,
+"why": "« Priya habite à Pune. »"
+},
+{
+"q": "Nisha...",
+"qen": "Nisha...",
+"opts": [
+"travaille à Pune",
+"étudie le français",
+"habite au Canada",
+"a soixante ans"
+],
+"a": 1,
+"why": "« Nisha est étudiante. Elle étudie le français. »"
+},
+{
+"q": "À la maison, ils parlent...",
+"qen": "At home they speak...",
+"opts": [
+"français",
+"anglais",
+"hindi",
+"gujarati"
+],
+"a": 3,
+"why": "« Ils parlent gujarati à la maison. »"
+}
+],
+"dur": 31.1,
+"size": 156047
+},
+{
+"id": "s1-histoire7",
+"set": 1,
+"u": 3,
+"kind": "story",
+"title": "Le premier jour du cours",
+"qs": [
+{
+"q": "Le cours commence à...",
+"qen": "The class starts at...",
+"opts": [
+"18 h 25",
+"18 h 30",
+"8 h 30",
+"19 h 30"
+],
+"a": 1,
+"why": "« À dix-huit heures trente. » 18 h 25 is the time he arrives."
+},
+{
+"q": "La salle est...",
+"qen": "The room is...",
+"opts": [
+"la salle 215",
+"la salle 250",
+"la salle 205",
+"la salle 350"
+],
+"a": 1,
+"why": "« deux cent cinquante » = 250."
+},
+{
+"q": "Il y a combien d'étudiants ?",
+"qen": "How many students?",
+"opts": [
+"2",
+"10",
+"12",
+"20"
+],
+"a": 2,
+"why": "« douze étudiants » = 12."
+},
+{
+"q": "Le cours coûte...",
+"qen": "The class costs...",
+"opts": [
+"365 $",
+"355 $",
+"265 $",
+"375 $"
+],
+"a": 0,
+"why": "« trois cent soixante-cinq » = 365."
+}
+],
+"dur": 27.2,
+"size": 136717
+},
+{
+"id": "s1-histoire8",
+"set": 1,
+"u": 3,
+"kind": "story",
+"title": "À la gare",
+"qs": [
+{
+"q": "Elle cherche le train de...",
+"qen": "She's looking for the train at...",
+"opts": [
+"9 h 15",
+"10 h",
+"13 h 40",
+"7 h"
+],
+"a": 0,
+"why": "« Le train de neuf heures quinze. »"
+},
+{
+"q": "Pourquoi le train est en retard ?",
+"qen": "Why is the train late?",
+"opts": [
+"Il y a un problème à Québec.",
+"Il y a un problème à Montréal.",
+"Le train est vieux.",
+"Il n'y a pas de raison."
+],
+"a": 1,
+"why": "« Il y a un problème à Montréal. » Québec is the destination - the trap."
+},
+{
+"q": "Le train arrive à Québec à...",
+"qen": "The train arrives in Quebec City at...",
+"opts": [
+"10 h",
+"13 h 14",
+"13 h 40",
+"14 h 30"
+],
+"a": 2,
+"why": "« treize heures quarante » = 13:40. Vers dix heures is when it reaches THIS station."
+},
+{
+"q": "Le train est le numéro...",
+"qen": "The train is number...",
+"opts": [
+"3",
+"7",
+"9",
+"13"
+],
+"a": 1,
+"why": "« le train numéro sept »."
+}
+],
+"dur": 29.6,
+"size": 148472
+},
+{
+"id": "s1-histoire9",
+"set": 1,
+"u": 3,
+"kind": "story",
+"title": "Une journée de Nisha",
+"qs": [
+{
+"q": "Nisha a...",
+"qen": "Nisha is...",
+"opts": [
+"11 ans",
+"20 ans",
+"21 ans",
+"31 ans"
+],
+"a": 2,
+"why": "« vingt et un ans » = 21."
+},
+{
+"q": "Elle arrive à l'école vers...",
+"qen": "She arrives at school around...",
+"opts": [
+"7 h 30",
+"8 h",
+"12 h",
+"21 h"
+],
+"a": 0,
+"why": "« vers sept heures et demie ». 8 h is when the class starts."
+},
+{
+"q": "Pourquoi est-ce qu'elle étudie le français ?",
+"qen": "Why does she study French?",
+"opts": [
+"pour le travail",
+"parce qu'elle aime Paris",
+"parce qu'elle a envie d'habiter à Montréal",
+"pour parler avec Léa"
+],
+"a": 2,
+"why": "« Parce qu'elle a envie d'habiter à Montréal ! »"
+},
+{
+"q": "Le soir, elle arrive à la maison à...",
+"qen": "In the evening, she gets home at...",
+"opts": [
+"19 h",
+"20 h",
+"21 h",
+"22 h"
+],
+"a": 2,
+"why": "« vingt et une heures » = 21:00."
+}
+],
+"dur": 32.2,
+"size": 161533
+},
+{
+"id": "s1-histoire10",
+"set": 1,
+"u": 4,
+"kind": "story",
+"title": "La famille de Meena",
+"qs": [
+{
+"q": "Le père de Meena a les cheveux...",
+"qen": "Meena's father has ... hair",
+"opts": [
+"noirs",
+"blancs",
+"gris",
+"bruns"
+],
+"a": 2,
+"why": "« il a les cheveux gris »."
+},
+{
+"q": "Rohan est...",
+"qen": "Rohan is...",
+"opts": [
+"le frère de Meena",
+"le mari de Meena",
+"le père de Meena",
+"le fils de Meena"
+],
+"a": 0,
+"why": "« J'ai un frère, Rohan. » Arpit is the husband."
+},
+{
+"q": "La grand-mère a...",
+"qen": "The grandmother is...",
+"opts": [
+"72 ans",
+"82 ans",
+"92 ans",
+"62 ans"
+],
+"a": 1,
+"why": "« quatre-vingt-deux » = 82."
+},
+{
+"q": "De quelle couleur est leur maison ?",
+"qen": "What colour is their house?",
+"opts": [
+"rouge",
+"blanche",
+"grise",
+"jaune"
+],
+"a": 1,
+"why": "« une petite maison blanche ». Red is the car - the trap."
+}
+],
+"dur": 41.7,
+"size": 208945
+},
+{
+"id": "s1-histoire11",
+"set": 1,
+"u": 4,
+"kind": "story",
+"title": "Le nouveau collègue",
+"qs": [
+{
+"q": "Marc est de...",
+"qen": "Marc is from...",
+"opts": [
+"Montréal",
+"Toronto",
+"Vancouver",
+"Québec"
+],
+"a": 2,
+"why": "« Il est de Vancouver. »"
+},
+{
+"q": "Marc a les yeux...",
+"qen": "Marc has ... eyes",
+"opts": [
+"bleus",
+"verts",
+"marron",
+"noirs"
+],
+"a": 1,
+"why": "Marc = yeux verts. Anna = yeux bleus - the trap."
+},
+{
+"q": "La femme de Marc est...",
+"qen": "Marc's wife is...",
+"opts": [
+"médecin",
+"professeure",
+"avocate",
+"ingénieure"
+],
+"a": 2,
+"why": "« Sa femme est avocate. »"
+},
+{
+"q": "Les enfants de Marc ont...",
+"qen": "Marc's children are...",
+"opts": [
+"6 et 9 ans",
+"6 et 10 ans",
+"2 et 9 ans",
+"16 et 19 ans"
+],
+"a": 0,
+"why": "« six et neuf ans »."
+}
+],
+"dur": 33.7,
+"size": 169109
+},
+{
+"id": "s1-histoire12",
+"set": 1,
+"u": 4,
+"kind": "story",
+"title": "Chez les grands-parents",
+"qs": [
+{
+"q": "Le grand-père a...",
+"qen": "The grandfather is...",
+"opts": [
+"75 ans",
+"85 ans",
+"95 ans",
+"65 ans"
+],
+"a": 1,
+"why": "« quatre-vingt-cinq » = 85."
+},
+{
+"q": "La tante est...",
+"qen": "The aunt is...",
+"opts": [
+"vendeuse",
+"infirmière",
+"médecin",
+"professeure"
+],
+"a": 1,
+"why": "« Ma tante est infirmière. » The uncle is the vendeur."
+},
+{
+"q": "La cousine a...",
+"qen": "The girl cousin is...",
+"opts": [
+"10 ans",
+"14 ans",
+"4 ans",
+"12 ans"
+],
+"a": 0,
+"why": "Cousine (girl) = 10. Cousin (boy) = 14 - listen for the -e."
+},
+{
+"q": "Le chat est...",
+"qen": "The cat is...",
+"opts": [
+"jeune et noir",
+"vieux et gris",
+"petit et blanc",
+"gros et orange"
+],
+"a": 1,
+"why": "« un vieux chat gris »."
+}
+],
+"dur": 40.7,
+"size": 204243
+},
+{
+"id": "s1-tcf1",
+"set": 1,
+"u": 1,
+"kind": "tcf",
+"title": "Présentation",
+"qs": [
+{
+"q": "Karim est...",
+"qen": "Karim is...",
+"opts": [
+"médecin",
+"infirmier",
+"professeur",
+"étudiant"
+],
+"a": 1,
+"why": "« Je suis infirmier ». Listen for the job right after « je suis »."
+}
+],
+"en": "Hello! I'm Karim. I'm Moroccan. I'm a nurse in Montreal.",
+"dur": 5.5,
+"size": 28047
+},
+{
+"id": "s1-tcf2",
+"set": 1,
+"u": 1,
+"kind": "tcf",
+"title": "Dialogue",
+"qs": [
+{
+"q": "L'homme s'appelle...",
+"qen": "The man's name is...",
+"opts": [
+"Marc",
+"Tom",
+"Karim",
+"Arpit"
+],
+"a": 1,
+"why": "« Non, madame, je suis Tom. » Marc is the other man - the trap."
+}
+],
+"en": "Excuse me, sir, are you Marc? - No, madam, I'm Tom. Marc is over there.",
+"dur": 7.0,
+"size": 35623
+},
+{
+"id": "s1-tcf3",
+"set": 1,
+"u": 2,
+"kind": "tcf",
+"title": "Message vocal",
+"qs": [
+{
+"q": "Priya a besoin...",
+"qen": "Priya needs...",
+"opts": [
+"d'un téléphone",
+"d'une voiture",
+"d'un ordinateur",
+"d'un livre"
+],
+"a": 2,
+"why": "« J'ai besoin d'un ordinateur »."
+}
+],
+"en": "Hi Arpit, it's Priya. I need a computer for work. Do you have a computer? Thanks!",
+"dur": 7.5,
+"size": 37843
+},
+{
+"id": "s1-tcf4",
+"set": 1,
+"u": 2,
+"kind": "tcf",
+"title": "Dialogue",
+"qs": [
+{
+"q": "Marc parle...",
+"qen": "Marc speaks...",
+"opts": [
+"espagnol et anglais",
+"anglais et un peu chinois",
+"français et espagnol",
+"chinois, pas anglais"
+],
+"a": 1,
+"why": "« Je ne parle pas espagnol » removes A and C."
+}
+],
+"en": "Do you speak Spanish, Marc? - No, I don't speak Spanish. I speak English and a little Chinese.",
+"dur": 8.2,
+"size": 41500
+},
+{
+"id": "s1-tcf5",
+"set": 1,
+"u": 3,
+"kind": "tcf",
+"title": "Message vocal",
+"qs": [
+{
+"q": "Pourquoi Léa téléphone-t-elle ?",
+"qen": "Why is Léa calling?",
+"opts": [
+"Elle est malade.",
+"Son train est en retard.",
+"Elle cherche la gare.",
+"Elle est à Toronto."
+],
+"a": 1,
+"why": "« le train est en retard ». She is AT the station, so C is a trap."
+}
+],
+"en": "Hello Arpit, it's Léa. I'm at the station, but the train is late. I arrive in Montreal around 7:30. See you tonight!",
+"dur": 9.0,
+"size": 45288
+},
+{
+"id": "s1-tcf6",
+"set": 1,
+"u": 3,
+"kind": "tcf",
+"title": "Dialogue à la gare",
+"qs": [
+{
+"q": "À quelle heure arrive le train de onze heures dix ?",
+"qen": "When does the 11:10 train arrive?",
+"opts": [
+"8 h 45",
+"11 h 10",
+"14 h 20",
+"4 h 20"
+],
+"a": 2,
+"why": "« quatorze heures vingt » = 14:20. 8 h 45 is the OTHER train. Two times, one question."
+}
+],
+"en": "Excuse me, sir, is there a train to Quebec City this morning? - Yes, there's one at 8:45 and one at 11:10. - And the 11:10 train arrives when? - At 14:20.",
+"dur": 16.3,
+"size": 81990
+},
+{
+"id": "s1-tcf7",
+"set": 1,
+"u": 3,
+"kind": "tcf",
+"title": "Annonce",
+"qs": [
+{
+"q": "Le cours est dans la salle...",
+"qen": "The class is in room...",
+"opts": [
+"302",
+"312",
+"213",
+"320"
+],
+"a": 1,
+"why": "« trois cent douze » = 312."
+}
+],
+"en": "Hello! The French class is in room 312, on the third floor. The class starts at 19:00.",
+"dur": 7.2,
+"size": 36798
+},
+{
+"id": "s1-tcf8",
+"set": 1,
+"u": 3,
+"kind": "tcf",
+"title": "Dialogue",
+"qs": [
+{
+"q": "Le téléphone coûte...",
+"qen": "The phone costs...",
+"opts": [
+"490 $",
+"270 $",
+"260 $",
+"290 $"
+],
+"a": 1,
+"why": "« deux cent soixante-dix » = 270. 490 is the computer."
+}
+],
+"en": "How much is the computer? - 490 dollars, sir. - And the phone? - 270 dollars.",
+"dur": 9.8,
+"size": 49468
+},
+{
+"id": "s1-tcf9",
+"set": 1,
+"u": 4,
+"kind": "tcf",
+"title": "Présentation",
+"qs": [
+{
+"q": "Qui est infirmière ?",
+"qen": "Who is a nurse?",
+"opts": [
+"Karim",
+"La femme de Karim",
+"La sœur de Karim",
+"La fille de Karim"
+],
+"a": 1,
+"why": "« Ma femme est infirmière » = my wife is a nurse. Karim works in a big company."
+}
+],
+"en": "My name is Karim. I'm 34. I'm Moroccan, but I live in Montreal with my wife and our two children. My wife is a nurse. I work in a big company.",
+"dur": 11.4,
+"size": 57435
+},
+{
+"id": "s1-tcf10",
+"set": 1,
+"u": 4,
+"kind": "tcf",
+"title": "Description",
+"qs": [
+{
+"q": "Comment est Nisha ?",
+"qen": "What is Nisha like?",
+"opts": [
+"grande et blonde",
+"petite et brune",
+"grande et brune",
+"petite et blonde"
+],
+"a": 1,
+"why": "« Elle est petite et brune »."
+}
+],
+"en": "My sister's name is Nisha. She is 21. She is short and dark-haired, and she has black eyes. She is very sporty.",
+"dur": 8.6,
+"size": 43460
+},
+{
+"id": "s1-tcf11",
+"set": 1,
+"u": 4,
+"kind": "tcf",
+"title": "Dialogue",
+"qs": [
+{
+"q": "La voiture de la femme est...",
+"qen": "The woman's car is...",
+"opts": [
+"rouge",
+"blanche",
+"grise",
+"noire"
+],
+"a": 1,
+"why": "« ma voiture est blanche ». The red car belongs to her brother."
+}
+],
+"en": "Is the red car yours? - No, my car is white. The red car is my brother's.",
+"dur": 8.6,
+"size": 43590
+},
+{
+"id": "s1-tcf12",
+"set": 1,
+"u": 4,
+"kind": "tcf",
+"title": "Message vocal",
+"qs": [
+{
+"q": "Rohan a besoin...",
+"qen": "Rohan needs...",
+"opts": [
+"d'une petite voiture",
+"d'une grande voiture",
+"d'un train",
+"d'une maison"
+],
+"a": 1,
+"why": "« Nous avons besoin d'une grande voiture ». Grandparents arriving = big car."
+}
+],
+"en": "Hello, it's Rohan. My parents and grandparents arrive in Ahmedabad tomorrow at 15:00. My grandfather is ninety! We need a big car.",
+"dur": 10.3,
+"size": 51949
+}
+]
+}
