@@ -71,6 +71,7 @@ const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&
 const fmt=t=>{t=Math.max(0,t|0);const h=t/3600|0,m=(t%3600)/60|0;return (h?h+':'+String(m).padStart(2,'0'):m)+':'+String(t%60).padStart(2,'0')};
 const ls={get:(k,d)=>{try{const v=localStorage.getItem('ec_'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set:(k,v)=>{try{localStorage.setItem('ec_'+k,JSON.stringify(v))}catch(e){}}};
 const KIND={ecouter:'Écouter',dire:"Dire d'abord",vocab:'Vocabulaire',story:'Histoire',tcf:'TCF'};
+let INST=null;window.addEventListener('beforeinstallprompt',e=>{e.preventDefault();INST=e;if(!location.hash)home()});window.addEventListener('appinstalled',()=>{INST=null;if(!location.hash)home()});
 let C=null,TR={},cur=null,raf=0,segI=-1,rate=ls.get('rate',1),hide=ls.get('hide',false),showEn=ls.get('en',true),loopN=null,autoNext=ls.get('auto',true),sleepAt=0,sleepEnd=false;
 const url=t=>'audio/'+t.id+'.mp3?v='+t.size;
 if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
@@ -95,12 +96,14 @@ function home(){head('Écoute','French A1 listening · TCF Canada',false);
    `<button class="tr" data-h="${u}"><b>Histoires</b><span>${st.length} stories · ${st.filter(t=>t.qs).reduce((a,t)=>a+t.qs.length,0)} questions</span></button></div></div>`});
   const tq=ts.filter(t=>t.kind==='tcf');
   h+=`<div class="card"><div class="meta"><span class="pill">TCF practice · Set ${S.id}</span><span>${tq.length} questions</span></div><p style="margin:8px 0">Short messages, announcements and dialogues, easiest first. One play only, like an exam.</p><button class="btn pri" data-tcf>Start TCF practice</button></div>`});
- h+=`<p class="note" style="text-align:center">Install: Chrome menu ⋮ → Install app. Updates arrive automatically when you open the app online.</p>`;
+ const standalone=matchMedia('(display-mode: standalone)').matches;
+ h+=standalone?`<p class="note" style="text-align:center">Installed app ✓ · updates arrive automatically when you open it online.</p>`:
+  `<div class="card"><b>Install Écoute as an app</b><p class="note" style="margin:4px 0 10px">Then open it from the Écoute icon on your home screen - no link needed. Downloads you make here are shared with the installed app.</p>${INST?'<button class="btn pri" id="inst">Install app</button>':'<div class="note">In Chrome: tap ⋮ (top right) → <b>Install app</b> (or <b>Add to Home screen</b> → <b>Install</b>). If you opened this link inside another app (WhatsApp, Claude, Gmail), first tap ⋮ → <b>Open in Chrome</b>.</div>'}</div>`;
  M.innerHTML=h;
  M.querySelectorAll('[data-p]').forEach(b=>b.onclick=()=>location.hash='p-'+b.dataset.p);
  M.querySelectorAll('[data-h]').forEach(b=>b.onclick=()=>location.hash='h-'+b.dataset.h);
  M.querySelectorAll('[data-tcf]').forEach(b=>b.onclick=()=>location.hash='tcf');
- C.sets.forEach(S=>dlUI(S.id))}
+ C.sets.forEach(S=>dlUI(S.id));if($('inst'))$('inst').onclick=async()=>{INST.prompt();await INST.userChoice;INST=null;home()}}
 /* ---------- OFFLINE DOWNLOAD ---------- */
 async function missing(setId){const ts=C.tracks.filter(t=>t.set===setId);let c;try{c=await caches.open('ecoute-audio')}catch(e){return null}
  const out=[];for(const t of ts){if(!(await c.match(new URL(url(t),location.href).href)))out.push(t)}return out}
