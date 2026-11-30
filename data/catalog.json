@@ -13,7 +13,50 @@
 "2": "J'ai trente et un ans. Je parle anglais.",
 "3": "Vous parlez anglais ?",
 "4": "Ma famille, mes amis"
-}
+},
+"listening": true
+},
+{
+"id": 2,
+"units": [
+5,
+6,
+7,
+8
+],
+"titles": {
+"5": "Ce week-end, je vais au cinéma.",
+"6": "Je voudrais prendre rendez-vous.",
+"7": "Ma journée",
+"8": "On fait les courses ?"
+},
+"listening": false
+},
+{
+"id": 3,
+"units": [
+9,
+10,
+11,
+12
+],
+"titles": {
+"9": "Excusez-moi, où est la gare ?",
+"10": "Il fait froid à Montréal !",
+"11": "Hier, j'ai travaillé tard.",
+"12": "Bilan A1"
+},
+"listening": false
+},
+{
+"id": 4,
+"units": [
+0
+],
+"titles": {
+"0": "Thèmes, cognates & extra words"
+},
+"listening": false
 }
 ],
 "tracks": [
@@ -1252,6 +1295,123 @@
 "en": "Hello, it's Rohan. My parents and grandparents arrive in Ahmedabad tomorrow at 15:00. My grandfather is ninety! We need a big car.",
 "dur": 10.3,
 "size": 51949
+},
+{
+"id": "vocab-u0",
+"set": 4,
+"u": 0,
+"kind": "vsprite",
+"n": 1038,
+"dur": 2645.4,
+"size": 13227068
+},
+{
+"id": "vocab-u1",
+"set": 1,
+"u": 1,
+"kind": "vsprite",
+"n": 91,
+"dur": 297.7,
+"size": 1488945
+},
+{
+"id": "vocab-u2",
+"set": 1,
+"u": 2,
+"kind": "vsprite",
+"n": 99,
+"dur": 367.0,
+"size": 1835329
+},
+{
+"id": "vocab-u3",
+"set": 1,
+"u": 3,
+"kind": "vsprite",
+"n": 87,
+"dur": 211.7,
+"size": 1059100
+},
+{
+"id": "vocab-u4",
+"set": 1,
+"u": 4,
+"kind": "vsprite",
+"n": 65,
+"dur": 219.4,
+"size": 1097500
+},
+{
+"id": "vocab-u5",
+"set": 2,
+"u": 5,
+"kind": "vsprite",
+"n": 50,
+"dur": 215.4,
+"size": 1077778
+},
+{
+"id": "vocab-u6",
+"set": 2,
+"u": 6,
+"kind": "vsprite",
+"n": 54,
+"dur": 184.3,
+"size": 921957
+},
+{
+"id": "vocab-u7",
+"set": 2,
+"u": 7,
+"kind": "vsprite",
+"n": 47,
+"dur": 239.4,
+"size": 1197419
+},
+{
+"id": "vocab-u8",
+"set": 2,
+"u": 8,
+"kind": "vsprite",
+"n": 60,
+"dur": 195.8,
+"size": 979688
+},
+{
+"id": "vocab-u9",
+"set": 3,
+"u": 9,
+"kind": "vsprite",
+"n": 56,
+"dur": 192.7,
+"size": 964015
+},
+{
+"id": "vocab-u10",
+"set": 3,
+"u": 10,
+"kind": "vsprite",
+"n": 86,
+"dur": 260.8,
+"size": 1304651
+},
+{
+"id": "vocab-u11",
+"set": 3,
+"u": 11,
+"kind": "vsprite",
+"n": 48,
+"dur": 185.5,
+"size": 927835
+},
+{
+"id": "vocab-u12",
+"set": 3,
+"u": 12,
+"kind": "vsprite",
+"n": 29,
+"dur": 112.3,
+"size": 562121
 }
 ]
 }
